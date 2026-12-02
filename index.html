@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+ 
     <title>Jabir LAGHRIBI — Portfolio BTS SIO SISR</title>
     <meta
         name="description"
@@ -14,27 +14,27 @@
     <meta property="og:description" content="Portfolio d'un étudiant en BTS SIO option SISR : systèmes, réseaux, cybersécurité, projets et veille technologique.">
     <meta property="og:type" content="website">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230284c7'/><text x='50' y='68' font-size='54' font-weight='700' text-anchor='middle' fill='white' font-family='Arial'>JL</text></svg>">
-
+ 
     <!-- Police Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
+ 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-
+ 
     <!-- Font Awesome -->
     <link
         rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     >
-
+ 
     <!-- Devicon -->
     <link
         rel="stylesheet"
         href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
     >
-
+ 
     <script>
         tailwind.config = {
             theme: {
@@ -49,20 +49,20 @@
             }
         };
     </script>
-
+ 
     <style>
         html {
             scroll-behavior: smooth;
         }
-
+ 
         body {
             overflow-x: hidden;
         }
-
+ 
         section {
             scroll-margin-top: 96px;
         }
-
+ 
         .glass {
             background: rgba(255, 255, 255, 0.88);
             border: 1px solid rgba(226, 232, 240, 0.9);
@@ -70,7 +70,7 @@
             backdrop-filter: blur(16px);
             box-shadow: 0 20px 50px -30px rgba(15, 23, 42, 0.2);
         }
-
+ 
         .section-label {
             display: inline-flex;
             align-items: center;
@@ -85,11 +85,11 @@
             letter-spacing: 0.08em;
             text-transform: uppercase;
         }
-
+ 
         .nav-link {
             position: relative;
         }
-
+ 
         .nav-link::after {
             content: "";
             position: absolute;
@@ -102,16 +102,16 @@
             transform: translateX(-50%);
             transition: width 180ms ease;
         }
-
+ 
         .nav-link:hover::after,
         .nav-link.active::after {
             width: 100%;
         }
-
+ 
         .nav-link.active {
             color: rgb(2 132 199);
         }
-
+ 
         .reveal {
             opacity: 0;
             transform: translateY(26px);
@@ -119,30 +119,30 @@
                 opacity 700ms ease,
                 transform 700ms ease;
         }
-
+ 
         .reveal.visible {
             opacity: 1;
             transform: translateY(0);
         }
-
+ 
         .hide-scrollbar {
             scrollbar-width: none;
             -ms-overflow-style: none;
         }
-
+ 
         .hide-scrollbar::-webkit-scrollbar {
             display: none;
         }
-
+ 
         .progress-fill {
             width: 0;
             transition: width 900ms ease;
         }
-
+ 
         .certification-slide.is-active .progress-fill {
             width: var(--progress);
         }
-
+ 
         .timeline-line {
             background: linear-gradient(
                 to bottom,
@@ -150,14 +150,14 @@
                 rgb(203 213 225)
             );
         }
-
+ 
         .soft-grid {
             background-image:
                 linear-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px),
                 linear-gradient(90deg, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
             background-size: 48px 48px;
         }
-
+ 
         /* Tableau de synthèse de veille */
         .synth-table th {
             background: rgb(240 249 255);
@@ -170,7 +170,7 @@
             border-bottom: 1px solid rgb(186 230 253);
             white-space: nowrap;
         }
-
+ 
         .synth-table td {
             padding: 1rem;
             vertical-align: top;
@@ -179,47 +179,47 @@
             color: rgb(71 85 105);
             border-bottom: 1px solid rgb(226 232 240);
         }
-
+ 
         .synth-table tr:last-child td {
             border-bottom: 0;
         }
-
+ 
         .synth-table tbody tr:hover {
             background: rgb(248 250 252);
         }
-
+ 
         :focus-visible {
             outline: 3px solid rgb(14 165 233);
             outline-offset: 3px;
         }
-
+ 
         @media (prefers-reduced-motion: reduce) {
             html {
                 scroll-behavior: auto;
             }
-
+ 
             .reveal {
                 opacity: 1;
                 transform: none;
                 transition: none;
             }
-
+ 
             .progress-fill {
                 transition: none;
             }
         }
     </style>
 </head>
-
+ 
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-sky-200 selection:text-slate-950">
-
+ 
     <!-- Décoration d'arrière-plan -->
     <div class="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
         <div class="absolute -left-32 top-32 h-96 w-96 rounded-full bg-sky-300 opacity-10 blur-3xl"></div>
         <div class="absolute -right-32 top-[38rem] h-[28rem] w-[28rem] rounded-full bg-indigo-300 opacity-10 blur-3xl"></div>
         <div class="absolute bottom-0 left-1/3 h-96 w-96 rounded-full bg-cyan-200 opacity-10 blur-3xl"></div>
     </div>
-
+ 
     <!-- Navigation -->
     <header class="fixed top-0 z-50 w-full border-b border-slate-200 bg-white/85 text-slate-800 backdrop-blur-xl">
         <nav
@@ -231,7 +231,7 @@
                 <span class="font-bold text-sky-600">Jabir</span>
                 <span class="font-bold text-slate-900">LAGHRIBI</span>
             </a>
-
+ 
             <!-- Navigation desktop -->
             <div class="hidden items-center justify-center gap-5 xl:flex">
                 <a href="#accueil" class="nav-link text-sm font-medium text-slate-600 transition hover:text-sky-600">Accueil</a>
@@ -243,7 +243,7 @@
                 <a href="#veille" class="nav-link text-sm font-medium text-slate-600 transition hover:text-sky-600">Veille</a>
                 <a href="#contact" class="nav-link text-sm font-medium text-slate-600 transition hover:text-sky-600">Contact</a>
             </div>
-
+ 
             <!-- CV + réseaux sociaux -->
             <div class="hidden shrink-0 items-center gap-2 sm:flex">
                 <a
@@ -255,7 +255,7 @@
                     <i class="fa-solid fa-file-pdf"></i>
                     CV
                 </a>
-
+ 
                 <a
                     href="https://www.linkedin.com/in/jabir-laghribi-494b08387"
                     target="_blank"
@@ -265,7 +265,7 @@
                 >
                     <i class="fa-brands fa-linkedin-in"></i>
                 </a>
-
+ 
                 <a
                     href="https://github.com/jlaghribi1-hash"
                     target="_blank"
@@ -276,7 +276,7 @@
                     <i class="fa-brands fa-github"></i>
                 </a>
             </div>
-
+ 
             <!-- Bouton mobile -->
             <button
                 id="menuButton"
@@ -289,7 +289,7 @@
                 <i id="menuIcon" class="fa-solid fa-bars"></i>
             </button>
         </nav>
-
+ 
         <!-- Menu mobile -->
         <div
             id="mobileMenu"
@@ -304,7 +304,7 @@
                 <a href="#epreuves" class="mobile-link rounded-xl px-4 py-3 font-medium text-slate-700 hover:bg-slate-100 hover:text-sky-700">E5/E6</a>
                 <a href="#veille" class="mobile-link rounded-xl px-4 py-3 font-medium text-slate-700 hover:bg-slate-100 hover:text-sky-700">Veille</a>
                 <a href="#contact" class="mobile-link rounded-xl px-4 py-3 font-medium text-slate-700 hover:bg-slate-100 hover:text-sky-700">Contact</a>
-
+ 
                 <div class="mt-3 flex flex-wrap gap-3 border-t border-slate-200 pt-4">
                     <a
                         href="https://drive.google.com/file/d/19gt0oMK07lihkKaQ-aOJwe92kWR_xwEN/view?usp=drive_link"
@@ -315,7 +315,7 @@
                         <i class="fa-solid fa-file-pdf"></i>
                         Mon CV
                     </a>
-
+ 
                     <a
                         href="https://www.linkedin.com/in/jabir-laghribi-494b08387"
                         target="_blank"
@@ -325,7 +325,7 @@
                         <i class="fa-brands fa-linkedin-in text-sky-700"></i>
                         LinkedIn
                     </a>
-
+ 
                     <a
                         href="https://github.com/jlaghribi1-hash"
                         target="_blank"
@@ -339,7 +339,7 @@
             </div>
         </div>
     </header>
-
+ 
     <main>
         <!-- Accueil -->
         <section
@@ -352,21 +352,21 @@
                         <i class="fa-solid fa-network-wired"></i>
                         Portfolio BTS SIO SISR
                     </span>
-
+ 
                     <h1 class="mt-7 text-5xl font-extrabold leading-tight tracking-tight sm:text-6xl lg:text-7xl">
                         <span class="font-bold text-sky-600">Jabir</span>
                         <span class="font-bold text-slate-900">LAGHRIBI</span>
                     </h1>
-
+ 
                     <p class="mt-6 text-xl font-semibold text-sky-700 sm:text-2xl">
                         Étudiant en BTS SIO - Option SISR
                     </p>
-
+ 
                     <p class="mt-6 max-w-2xl text-base leading-8 text-slate-600 sm:text-lg">
                         Futur administrateur systèmes et réseaux, passionné par
                         l'infrastructure, la sécurité et l'automatisation.
                     </p>
-
+ 
                     <div class="mt-9 flex flex-wrap gap-4">
                         <a
                             href="#projets"
@@ -375,7 +375,7 @@
                             <i class="fa-solid fa-diagram-project"></i>
                             Voir les projets
                         </a>
-
+ 
                         <a
                             href="https://drive.google.com/file/d/19gt0oMK07lihkKaQ-aOJwe92kWR_xwEN/view?usp=drive_link"
                             target="_blank"
@@ -385,7 +385,7 @@
                             <i class="fa-solid fa-file-pdf"></i>
                             Voir mon CV
                         </a>
-
+ 
                         <a
                             href="https://www.linkedin.com/in/jabir-laghribi-494b08387"
                             target="_blank"
@@ -395,7 +395,7 @@
                             <i class="fa-brands fa-linkedin-in"></i>
                             LinkedIn
                         </a>
-
+ 
                         <a
                             href="https://github.com/jlaghribi1-hash"
                             target="_blank"
@@ -407,45 +407,45 @@
                         </a>
                     </div>
                 </div>
-
+ 
                 <div class="reveal lg:justify-self-end">
                     <div class="glass relative mx-auto max-w-md rounded-3xl p-8">
                         <div class="mb-8 flex items-center justify-between">
                             <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-sky-50 text-2xl text-sky-700">
                                 <i class="fa-solid fa-server"></i>
                             </div>
-
+ 
                             <span class="rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-700">
                                 Disponible
                             </span>
                         </div>
-
+ 
                         <h2 class="text-2xl font-bold text-slate-900">
                             Infrastructure, réseau et cybersécurité
                         </h2>
-
+ 
                         <p class="mt-4 leading-7 text-slate-600">
                             Déploiement de postes, administration Windows,
                             segmentation réseau, automatisation et sécurisation
                             des infrastructures.
                         </p>
-
+ 
                         <div class="mt-7 grid grid-cols-2 gap-3">
                             <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
                                 <i class="fa-brands fa-windows text-xl text-sky-600"></i>
                                 <p class="mt-2 text-sm font-semibold text-slate-800">Windows Server</p>
                             </div>
-
+ 
                             <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
                                 <i class="fa-solid fa-shield-halved text-xl text-sky-600"></i>
                                 <p class="mt-2 text-sm font-semibold text-slate-800">Cybersécurité</p>
                             </div>
-
+ 
                             <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
                                 <i class="fa-solid fa-network-wired text-xl text-sky-600"></i>
                                 <p class="mt-2 text-sm font-semibold text-slate-800">Réseaux</p>
                             </div>
-
+ 
                             <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
                                 <i class="fa-solid fa-code text-xl text-sky-600"></i>
                                 <p class="mt-2 text-sm font-semibold text-slate-800">Automatisation</p>
@@ -455,7 +455,7 @@
                 </div>
             </div>
         </section>
-
+ 
         <!-- À propos -->
         <section id="apropos" class="px-5 py-28 sm:px-8 lg:py-36">
             <div class="mx-auto max-w-7xl">
@@ -465,15 +465,15 @@
                         Une approche curieuse, méthodique et orientée solutions
                     </h2>
                 </div>
-
+ 
                 <div class="mt-14 grid gap-8 lg:grid-cols-[0.85fr_1.15fr]">
                     <article class="glass reveal rounded-3xl p-7 sm:p-9">
                         <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-sky-50 text-xl text-sky-700">
                             <i class="fa-solid fa-user-gear"></i>
                         </div>
-
+ 
                         <h3 class="mt-6 text-2xl font-bold text-slate-900">Mon profil</h3>
-
+ 
                         <p class="mt-5 leading-8 text-slate-600">
                             Passionné par l'informatique depuis mon plus jeune âge,
                             ma curiosité m'a d'abord poussé à comprendre l'envers du
@@ -482,7 +482,7 @@
                             s'est transformée en vocation, m'orientant vers la gestion
                             des infrastructures (SISR).
                         </p>
-
+ 
                         <p class="mt-4 leading-8 text-slate-600">
                             Curieux et débrouillard, j'aime automatiser les tâches et
                             résoudre des problèmes complexes. Après l'obtention de mon
@@ -490,7 +490,7 @@
                             un intérêt pour le master cloud et le master
                             administration systèmes et réseaux.
                         </p>
-
+ 
                         <a
                             href="https://drive.google.com/file/d/19gt0oMK07lihkKaQ-aOJwe92kWR_xwEN/view?usp=drive_link"
                             target="_blank"
@@ -501,7 +501,7 @@
                             Consulter mon CV
                         </a>
                     </article>
-
+ 
                     <!-- Certifications -->
                     <div class="reveal">
                         <div class="mb-5 flex items-center justify-between gap-4">
@@ -509,7 +509,7 @@
                                 <p class="text-sm font-bold uppercase tracking-widest text-sky-700">Certifications</p>
                                 <h3 class="mt-2 text-2xl font-bold text-slate-900">Attestations et formations</h3>
                             </div>
-
+ 
                             <div class="flex gap-2">
                                 <button id="certPrev" type="button" aria-label="Certification précédente"
                                     class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-slate-300 bg-white text-slate-700 transition hover:border-sky-300 hover:bg-sky-50 hover:text-sky-700">
@@ -521,7 +521,7 @@
                                 </button>
                             </div>
                         </div>
-
+ 
                         <div id="certificationSlider" class="hide-scrollbar flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth">
                             <!-- Certification ANSSI -->
                             <article class="certification-slide is-active glass min-w-full snap-center rounded-3xl p-7 sm:p-9">
@@ -539,7 +539,7 @@
                                         Obtenue le 28 Décembre 2025
                                     </span>
                                 </div>
-
+ 
                                 <div class="mt-8 space-y-5">
                                     <div>
                                         <div class="mb-2 flex items-center justify-between gap-4 text-sm">
@@ -550,7 +550,7 @@
                                             <div class="progress-fill h-full rounded-full bg-sky-600" style="--progress: 86%;"></div>
                                         </div>
                                     </div>
-
+ 
                                     <div>
                                         <div class="mb-2 flex items-center justify-between gap-4 text-sm">
                                             <span class="font-medium text-slate-700">Sécurité de l'authentification</span>
@@ -560,7 +560,7 @@
                                             <div class="progress-fill h-full rounded-full bg-sky-600" style="--progress: 88%;"></div>
                                         </div>
                                     </div>
-
+ 
                                     <div>
                                         <div class="mb-2 flex items-center justify-between gap-4 text-sm">
                                             <span class="font-medium text-slate-700">Sécurité sur Internet</span>
@@ -570,7 +570,7 @@
                                             <div class="progress-fill h-full rounded-full bg-sky-600" style="--progress: 90%;"></div>
                                         </div>
                                     </div>
-
+ 
                                     <div>
                                         <div class="mb-2 flex items-center justify-between gap-4 text-sm">
                                             <span class="font-medium text-slate-700">Sécurité du poste de travail et nomadisme</span>
@@ -581,14 +581,14 @@
                                         </div>
                                     </div>
                                 </div>
-
+ 
                                 <a href="./attestation-anssi.pdf" target="_blank" rel="noopener noreferrer"
                                     class="mt-8 inline-flex items-center gap-2 rounded-xl border border-sky-300 bg-white px-5 py-3 text-sm font-semibold text-sky-700 transition hover:bg-sky-600 hover:text-white">
                                     <i class="fa-solid fa-file-pdf"></i>
                                     Voir l'attestation officielle
                                 </a>
                             </article>
-
+ 
                             <!-- Certification CNIL -->
                             <article class="certification-slide glass min-w-full snap-center rounded-3xl p-7 sm:p-9">
                                 <div class="flex flex-wrap items-start justify-between gap-5">
@@ -605,14 +605,14 @@
                                         En cours de préparation
                                     </span>
                                 </div>
-
+ 
                                 <p class="mt-8 max-w-2xl leading-8 text-slate-600">
                                     Formation consacrée aux principes du Règlement
                                     général sur la protection des données, aux
                                     responsabilités des organisations et aux bonnes
                                     pratiques de sécurisation des données personnelles.
                                 </p>
-
+ 
                                 <div class="mt-8 grid gap-3 sm:grid-cols-2">
                                     <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
                                         <i class="fa-solid fa-user-shield text-sky-700"></i>
@@ -625,7 +625,7 @@
                                 </div>
                             </article>
                         </div>
-
+ 
                         <div id="certDots" class="mt-5 flex justify-center gap-2">
                             <button type="button" class="cert-dot h-2.5 w-7 rounded-full bg-sky-600 transition" aria-label="Afficher la certification ANSSI"></button>
                             <button type="button" class="cert-dot h-2.5 w-2.5 rounded-full bg-slate-300 transition" aria-label="Afficher la certification CNIL"></button>
@@ -634,7 +634,7 @@
                 </div>
             </div>
         </section>
-
+ 
         <!-- Compétences -->
         <section id="competences" class="border-y border-slate-200 bg-white px-5 py-28 sm:px-8 lg:py-36">
             <div class="mx-auto max-w-7xl">
@@ -646,7 +646,7 @@
                         pratiques et mes activités d'administration.
                     </p>
                 </div>
-
+ 
                 <div class="mt-14 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
                     <!-- Systèmes -->
                     <article class="glass reveal rounded-3xl p-6">
@@ -673,7 +673,7 @@
                             </div>
                         </div>
                     </article>
-
+ 
                     <!-- Réseaux -->
                     <article class="glass reveal rounded-3xl p-6">
                         <div class="flex items-center gap-3">
@@ -699,7 +699,7 @@
                             </div>
                         </div>
                     </article>
-
+ 
                     <!-- Virtualisation -->
                     <article class="glass reveal rounded-3xl p-6">
                         <div class="flex items-center gap-3">
@@ -721,7 +721,7 @@
                             </div>
                         </div>
                     </article>
-
+ 
                     <!-- Scripting -->
                     <article class="glass reveal rounded-3xl p-6">
                         <div class="flex items-center gap-3">
@@ -750,7 +750,7 @@
                 </div>
             </div>
         </section>
-
+ 
         <!-- Parcours -->
         <section id="parcours" class="px-5 py-28 sm:px-8 lg:py-36">
             <div class="mx-auto max-w-5xl">
@@ -758,7 +758,7 @@
                     <span class="section-label"><i class="fa-solid fa-graduation-cap"></i> Parcours</span>
                     <h2 class="mt-6 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Formation et expériences</h2>
                 </div>
-
+ 
                 <!-- Recherche de stage -->
                 <div class="reveal mt-12 rounded-3xl border-2 border-sky-300 bg-gradient-to-r from-sky-50 to-white p-6 shadow-md sm:p-8">
                     <div class="flex flex-col gap-5 sm:flex-row sm:items-center">
@@ -777,11 +777,11 @@
                         </div>
                     </div>
                 </div>
-
+ 
                 <!-- Timeline -->
                 <div class="relative mt-14 space-y-10 pl-10 sm:pl-14">
                     <div class="timeline-line absolute bottom-3 left-[15px] top-3 w-px sm:left-[23px]"></div>
-
+ 
                     <article class="reveal relative">
                         <div class="absolute -left-10 top-1 flex h-8 w-8 items-center justify-center rounded-full border-4 border-slate-50 bg-sky-600 text-xs text-white sm:-left-14 sm:h-12 sm:w-12">
                             <i class="fa-solid fa-book-open"></i>
@@ -797,7 +797,7 @@
                             </p>
                         </div>
                     </article>
-
+ 
                     <article class="reveal relative">
                         <div class="absolute -left-10 top-1 flex h-8 w-8 items-center justify-center rounded-full border-4 border-slate-50 bg-sky-600 text-xs text-white sm:-left-14 sm:h-12 sm:w-12">
                             <i class="fa-solid fa-briefcase"></i>
@@ -812,7 +812,7 @@
                             </p>
                         </div>
                     </article>
-
+ 
                     <article class="reveal relative">
                         <div class="absolute -left-10 top-1 flex h-8 w-8 items-center justify-center rounded-full border-4 border-slate-50 bg-slate-500 text-xs text-white sm:-left-14 sm:h-12 sm:w-12">
                             <i class="fa-solid fa-award"></i>
@@ -826,7 +826,7 @@
                 </div>
             </div>
         </section>
-
+ 
         <!-- Projets -->
         <section id="projets" class="border-y border-slate-200 bg-white px-5 py-28 sm:px-8 lg:py-36">
             <div class="mx-auto max-w-7xl">
@@ -840,14 +840,14 @@
                             de maintenance.
                         </p>
                     </div>
-
+ 
                     <a href="#epreuves"
                         class="inline-flex w-fit items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-800 transition hover:bg-slate-100">
                         Voir leur intégration E5
                         <i class="fa-solid fa-arrow-down"></i>
                     </a>
                 </div>
-
+ 
                 <div class="mt-14 grid gap-8 lg:grid-cols-2">
                     <!-- Projet 1 -->
                     <article class="reveal flex h-full flex-col rounded-3xl border border-slate-200 bg-white p-7 shadow-md sm:p-8">
@@ -859,28 +859,28 @@
                                 Masterisation &amp; Déploiement
                             </span>
                         </div>
-
+ 
                         <h3 class="mt-7 text-2xl font-bold text-slate-900">Master ISO Windows 11 Personnalisée</h3>
-
+ 
                         <p class="mt-4 flex-grow leading-8 text-slate-600">
                             Élaboration d'une image Windows 11 standardisée et
                             optimisée pour entreprise avec NTLite (intégration des
                             MAJ cumulatives, pilotes et documentation technique).
                         </p>
-
+ 
                         <div class="mt-6 flex flex-wrap gap-2">
                             <span class="rounded-full border border-slate-200 bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-700">NTLite</span>
                             <span class="rounded-full border border-slate-200 bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-700">Windows 11</span>
                             <span class="rounded-full border border-slate-200 bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-700">Documentation</span>
                         </div>
-
+ 
                         <a href="https://github.com/jlaghribi1-hash/ISO-windows-11-personalis-e" target="_blank" rel="noopener noreferrer"
                             class="mt-8 inline-flex w-fit items-center gap-2 rounded-xl border border-slate-300 bg-slate-100 px-5 py-3 text-sm font-semibold text-slate-900 transition hover:border-sky-500 hover:bg-sky-500 hover:text-white">
                             <i class="fa-brands fa-github"></i>
                             Consulter le projet sur GitHub
                         </a>
                     </article>
-
+ 
                     <!-- Projet 2 -->
                     <article class="reveal flex h-full flex-col rounded-3xl border border-slate-200 bg-white p-7 shadow-md sm:p-8">
                         <div class="flex flex-wrap items-start justify-between gap-4">
@@ -891,23 +891,23 @@
                                 Automatisation &amp; Scripting
                             </span>
                         </div>
-
+ 
                         <h3 class="mt-7 text-2xl font-bold text-slate-900">Scripts de Déploiement &amp; Maintenance</h3>
-
+ 
                         <p class="mt-4 flex-grow leading-8 text-slate-600">
                             Développement de scripts PowerShell et Batch (menu
                             interactif, renommage, activation, Wi-Fi), installation
                             silencieuse du socle applicatif avec Ninite et
                             automatisation des sauvegardes.
                         </p>
-
+ 
                         <div class="mt-6 flex flex-wrap gap-2">
                             <span class="rounded-full border border-slate-200 bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-700">PowerShell</span>
                             <span class="rounded-full border border-slate-200 bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-700">Batch</span>
                             <span class="rounded-full border border-slate-200 bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-700">Ninite</span>
                             <span class="rounded-full border border-slate-200 bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-700">Sauvegarde</span>
                         </div>
-
+ 
                         <a href="https://github.com/jlaghribi1-hash/logiciel-script-automatis-e" target="_blank" rel="noopener noreferrer"
                             class="mt-8 inline-flex w-fit items-center gap-2 rounded-xl border border-slate-300 bg-slate-100 px-5 py-3 text-sm font-semibold text-slate-900 transition hover:border-sky-500 hover:bg-sky-500 hover:text-white">
                             <i class="fa-brands fa-github"></i>
@@ -917,7 +917,7 @@
                 </div>
             </div>
         </section>
-
+ 
         <!-- Épreuves E5 / E6 -->
         <section id="epreuves" class="px-5 py-28 sm:px-8 lg:py-36">
             <div class="mx-auto max-w-7xl">
@@ -925,7 +925,7 @@
                     <span class="section-label"><i class="fa-solid fa-file-signature"></i> Épreuves professionnelles</span>
                     <h2 class="mt-6 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Épreuves E5 et E6</h2>
                 </div>
-
+ 
                 <!-- E5 -->
                 <article class="glass reveal mt-14 rounded-3xl p-7 sm:p-10">
                     <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-start">
@@ -948,7 +948,7 @@
                             <i class="fa-solid fa-screwdriver-wrench"></i>
                         </div>
                     </div>
-
+ 
                     <div class="mt-8 flex flex-wrap gap-2">
                         <span class="rounded-full border border-slate-200 bg-slate-100 px-3 py-2 text-xs font-semibold text-slate-700">Gérer le patrimoine informatique</span>
                         <span class="rounded-full border border-slate-200 bg-slate-100 px-3 py-2 text-xs font-semibold text-slate-700">Répondre aux incidents et demandes</span>
@@ -957,7 +957,7 @@
                         <span class="rounded-full border border-slate-200 bg-slate-100 px-3 py-2 text-xs font-semibold text-slate-700">Mettre à disposition un service</span>
                         <span class="rounded-full border border-slate-200 bg-slate-100 px-3 py-2 text-xs font-semibold text-slate-700">Organiser son développement professionnel</span>
                     </div>
-
+ 
                     <div class="mt-10 grid gap-6 lg:grid-cols-2">
                         <!-- Projet E5 1 -->
                         <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
@@ -967,29 +967,29 @@
                                 </div>
                                 <span class="rounded-full border border-sky-200 bg-sky-50 px-3 py-1 text-xs font-bold text-sky-700">Réalisation E5</span>
                             </div>
-
+ 
                             <h4 class="mt-5 text-xl font-bold text-slate-900">Master ISO Windows 11 Personnalisée</h4>
-
+ 
                             <p class="mt-3 leading-7 text-slate-600">
                                 Masterisation d'une image Windows 11 avec NTLite,
                                 intégration des mises à jour et des pilotes, puis
                                 rédaction d'une documentation technique pour assurer
                                 un déploiement reproductible.
                             </p>
-
+ 
                             <ul class="mt-5 space-y-3 text-sm text-slate-700">
                                 <li class="flex gap-3"><i class="fa-solid fa-check mt-1 text-sky-600"></i> Recensement et standardisation des configurations</li>
                                 <li class="flex gap-3"><i class="fa-solid fa-check mt-1 text-sky-600"></i> Préparation et déploiement d'un poste de travail</li>
                                 <li class="flex gap-3"><i class="fa-solid fa-check mt-1 text-sky-600"></i> Documentation et continuité du service</li>
                             </ul>
-
+ 
                             <a href="https://github.com/jlaghribi1-hash/ISO-windows-11-personalis-e" target="_blank" rel="noopener noreferrer"
                                 class="mt-6 inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-slate-100 px-4 py-2.5 text-sm font-semibold text-slate-900 transition hover:border-sky-500 hover:bg-sky-500 hover:text-white">
                                 <i class="fa-brands fa-github"></i>
                                 Consulter sur GitHub
                             </a>
                         </div>
-
+ 
                         <!-- Projet E5 2 -->
                         <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
                             <div class="flex items-center justify-between gap-4">
@@ -998,22 +998,22 @@
                                 </div>
                                 <span class="rounded-full border border-sky-200 bg-sky-50 px-3 py-1 text-xs font-bold text-sky-700">Réalisation E5</span>
                             </div>
-
+ 
                             <h4 class="mt-5 text-xl font-bold text-slate-900">Scripts de Déploiement &amp; Maintenance</h4>
-
+ 
                             <p class="mt-3 leading-7 text-slate-600">
                                 Scripts PowerShell et Batch pour automatiser la
                                 configuration post-installation, le renommage,
                                 l'activation, le Wi-Fi, le socle logiciel Ninite et
                                 les sauvegardes.
                             </p>
-
+ 
                             <ul class="mt-5 space-y-3 text-sm text-slate-700">
                                 <li class="flex gap-3"><i class="fa-solid fa-check mt-1 text-sky-600"></i> Automatisation des tâches d'administration</li>
                                 <li class="flex gap-3"><i class="fa-solid fa-check mt-1 text-sky-600"></i> Réduction des erreurs de configuration</li>
                                 <li class="flex gap-3"><i class="fa-solid fa-check mt-1 text-sky-600"></i> Installation et maintenance du socle applicatif</li>
                             </ul>
-
+ 
                             <a href="https://github.com/jlaghribi1-hash/logiciel-script-automatis-e" target="_blank" rel="noopener noreferrer"
                                 class="mt-6 inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-slate-100 px-4 py-2.5 text-sm font-semibold text-slate-900 transition hover:border-sky-500 hover:bg-sky-500 hover:text-white">
                                 <i class="fa-brands fa-github"></i>
@@ -1022,7 +1022,7 @@
                         </div>
                     </div>
                 </article>
-
+ 
                 <!-- E6 -->
                 <article class="glass reveal mt-8 rounded-3xl p-7 sm:p-10">
                     <div class="grid gap-8 lg:grid-cols-[auto_1fr] lg:items-start">
@@ -1054,7 +1054,7 @@
                 </article>
             </div>
         </section>
-
+ 
         <!-- Veille technologique -->
         <section id="veille" class="border-y border-slate-200 bg-white px-5 py-28 sm:px-8 lg:py-36">
             <div class="mx-auto max-w-7xl">
@@ -1064,7 +1064,7 @@
                         SASE, ZTNA et sécurisation du travail hybride
                     </h2>
                 </div>
-
+ 
                 <article class="glass reveal mt-14 overflow-hidden rounded-3xl">
                     <div class="border-b border-slate-200 bg-gradient-to-r from-sky-50 via-white to-slate-50 p-7 sm:p-10">
                         <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-start">
@@ -1086,7 +1086,7 @@
                             </div>
                         </div>
                     </div>
-
+ 
                     <div class="grid gap-10 p-7 sm:p-10 lg:grid-cols-2">
                         <!-- Contexte -->
                         <div>
@@ -1094,7 +1094,7 @@
                                 <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-sky-50 text-sky-700"><i class="fa-solid fa-circle-question"></i></div>
                                 <h4 class="text-xl font-bold text-slate-900">Problématique et contexte</h4>
                             </div>
-
+ 
                             <p class="mt-5 leading-8 text-slate-600">
                                 L'explosion du télétravail et l'usage massif du Cloud
                                 rendent les architectures en étoile basées sur un VPN
@@ -1122,11 +1122,11 @@
                                 qu'ils se trouvent.
                             </p>
                         </div>
-
+ 
                         <!-- Schéma synthétique -->
                         <div class="rounded-3xl border border-slate-200 bg-slate-50 p-6 sm:p-8">
                             <p class="text-sm font-bold uppercase tracking-widest text-slate-500">Évolution de l'architecture</p>
-
+ 
                             <div class="mt-6 space-y-5">
                                 <div class="rounded-2xl border border-slate-200 bg-white p-5">
                                     <div class="flex items-center gap-3">
@@ -1138,9 +1138,9 @@
                                         l'entreprise → Applications et services Cloud.
                                     </p>
                                 </div>
-
+ 
                                 <div class="flex justify-center text-sky-600"><i class="fa-solid fa-arrow-down text-xl"></i></div>
-
+ 
                                 <div class="rounded-2xl border border-sky-200 bg-sky-50 p-5">
                                     <div class="flex items-center gap-3">
                                         <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-white text-sky-700"><i class="fa-solid fa-cloud"></i></div>
@@ -1153,7 +1153,7 @@
                                     </p>
                                 </div>
                             </div>
-
+ 
                             <div class="mt-6 flex flex-wrap gap-2">
                                 <span class="rounded-full border border-sky-200 bg-white px-3 py-1.5 text-xs font-semibold text-sky-700">SD-WAN</span>
                                 <span class="rounded-full border border-sky-200 bg-white px-3 py-1.5 text-xs font-semibold text-sky-700">ZTNA</span>
@@ -1163,14 +1163,14 @@
                             </div>
                         </div>
                     </div>
-
+ 
                     <!-- Piliers techniques -->
                     <div class="border-t border-slate-200 bg-slate-50/80 p-7 sm:p-10">
                         <div class="flex items-center gap-3">
                             <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-white text-sky-700 shadow-sm"><i class="fa-solid fa-layer-group"></i></div>
                             <h4 class="text-xl font-bold text-slate-900">Piliers techniques suivis</h4>
                         </div>
-
+ 
                         <div class="mt-7 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
                             <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
                                 <i class="fa-solid fa-triangle-exclamation text-xl text-amber-600"></i>
@@ -1208,14 +1208,14 @@
                             </div>
                         </div>
                     </div>
-
+ 
                     <!-- Comment je récupère les informations -->
                     <div class="border-t border-slate-200 p-7 sm:p-10">
                         <div class="flex items-center gap-3">
                             <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-sky-50 text-sky-700"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
                             <h4 class="text-xl font-bold text-slate-900">Comment je récupère les informations</h4>
                         </div>
-
+ 
                         <p class="mt-5 max-w-3xl leading-8 text-slate-600">
                             Je ne cherche pas les informations à la main chaque jour :
                             deux outils me les apportent. Google Alerts m'envoie les
@@ -1223,7 +1223,7 @@
                             rassemble les derniers articles de mes sites de référence
                             au même endroit.
                         </p>
-
+ 
                         <div class="mt-8 grid gap-6 lg:grid-cols-2">
                             <!-- Google Alerts -->
                             <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
@@ -1234,14 +1234,14 @@
                                         <h5 class="text-xl font-bold text-slate-900">Google Alerts</h5>
                                     </div>
                                 </div>
-
+ 
                                 <p class="mt-4 leading-7 text-slate-600">
                                     J'ai créé 6 alertes sur le SASE, le Zero Trust et les
                                     failles VPN, en français et en anglais. Dès qu'un
                                     nouveau contenu correspond, Google me le signale
                                     par e-mail.
                                 </p>
-
+ 
                                 <ol class="mt-5 space-y-3 text-sm leading-6 text-slate-700">
                                     <li class="flex gap-3"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sky-600 text-xs font-bold text-white">1</span> J'ouvre google.com/alerts et je saisis les mots-clés, par exemple « SASE » ou « faille VPN ».</li>
                                     <li class="flex gap-3"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sky-600 text-xs font-bold text-white">2</span> Dans « Afficher les options », je règle la fréquence, le type de sources, la langue et la région.</li>
@@ -1249,14 +1249,16 @@
                                     <li class="flex gap-3"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sky-600 text-xs font-bold text-white">4</span> Je lis les e-mails reçus et je garde seulement les articles utiles à ma problématique.</li>
                                 </ol>
                                 <figure class="mt-6 overflow-hidden rounded-2xl border border-slate-200 bg-slate-50">
-                                    <img src="./google-alerts.png" alt="Capture d'écran de mes 6 alertes Google Alerts" loading="lazy" class="w-full">
+                                    <a href="https://drive.google.com/file/d/1OSENlhsJoozWf4L1I0Ol5o7mk_2cg24A/view?usp=sharing" target="_blank" rel="noopener noreferrer" title="Ouvrir la capture en grand">
+                                        <img src="https://lh3.googleusercontent.com/d/1OSENlhsJoozWf4L1I0Ol5o7mk_2cg24A" alt="Capture d'écran de mes 6 alertes Google Alerts (cliquer pour ouvrir)" loading="lazy" referrerpolicy="no-referrer" class="w-full">
+                                    </a>
                                     <figcaption class="border-t border-slate-200 px-4 py-3 text-xs leading-5 text-slate-500">
                                         Mes 6 alertes : « SASE » Gartner, « SASE » OR « ZTNA » VPN, « SASE » télétravail,
                                         « VPN vulnerability » exploited, « Zero Trust » entreprise, vulnérabilité VPN.
                                     </figcaption>
                                 </figure>
                             </div>
-
+ 
                             <!-- Feedly -->
                             <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
                                 <div class="flex items-center gap-4">
@@ -1266,14 +1268,14 @@
                                         <h5 class="text-xl font-bold text-slate-900">Feedly</h5>
                                     </div>
                                 </div>
-
+ 
                                 <p class="mt-4 leading-7 text-slate-600">
                                     Feedly est un lecteur de flux RSS. J'y suis les sites
                                     de BleepingComputer et du CERT-FR : leurs nouveaux
                                     articles arrivent automatiquement dans un seul
                                     espace de lecture.
                                 </p>
-
+ 
                                 <ol class="mt-5 space-y-3 text-sm leading-6 text-slate-700">
                                     <li class="flex gap-3"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sky-600 text-xs font-bold text-white">1</span> Je crée un compte Feedly et j'ajoute chaque source avec le bouton « Follow » (adresse du site ou du flux RSS).</li>
                                     <li class="flex gap-3"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sky-600 text-xs font-bold text-white">2</span> Je range les sources dans un dossier dédié à ma veille sur le SASE.</li>
@@ -1282,7 +1284,7 @@
                                 </ol>
                             </div>
                         </div>
-
+ 
                         <!-- Du flux à la fiche -->
                         <div class="mt-8 rounded-3xl border border-sky-200 bg-sky-50 p-6 sm:p-8">
                             <p class="text-sm font-bold uppercase tracking-widest text-sky-700">Du flux d'informations à la fiche de synthèse</p>
@@ -1306,14 +1308,14 @@
                             </div>
                         </div>
                     </div>
-
+ 
                     <!-- Outils et sources -->
                     <div class="border-t border-slate-200 bg-slate-50/80 p-7 sm:p-10">
                         <div class="flex items-center gap-3">
                             <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-white text-sky-700 shadow-sm"><i class="fa-solid fa-rss"></i></div>
                             <h4 class="text-xl font-bold text-slate-900">Outils et sources de veille utilisés</h4>
                         </div>
-
+ 
                         <div class="mt-7 grid gap-5 md:grid-cols-3">
                             <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
                                 <h5 class="flex items-center gap-2 font-bold text-slate-900"><i class="fa-solid fa-bell text-sky-700"></i> Outils</h5>
@@ -1323,7 +1325,7 @@
                                     <li class="flex items-center gap-2"><i class="fa-solid fa-check text-sky-600"></i> Catalogue CISA KEV</li>
                                 </ul>
                             </div>
-
+ 
                             <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
                                 <h5 class="flex items-center gap-2 font-bold text-slate-900"><i class="fa-solid fa-newspaper text-sky-700"></i> Sources suivies</h5>
                                 <ul class="mt-4 space-y-2 text-sm text-slate-600">
@@ -1332,7 +1334,7 @@
                                     <li>Gartner (adoption du SASE)</li>
                                 </ul>
                             </div>
-
+ 
                             <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
                                 <h5 class="flex items-center gap-2 font-bold text-slate-900"><i class="fa-solid fa-landmark text-sky-700"></i> Références officielles</h5>
                                 <ul class="mt-4 space-y-2 text-sm text-slate-600">
@@ -1342,7 +1344,7 @@
                             </div>
                         </div>
                     </div>
-
+ 
                     <!-- Fiche de synthèse -->
                     <div class="border-t border-slate-200 p-7 sm:p-10">
                         <div class="flex flex-col justify-between gap-5 lg:flex-row lg:items-center">
@@ -1353,14 +1355,14 @@
                                     <p class="mt-1 text-sm text-slate-600">Les 6 sources les plus importantes, avec ce qu'elles apportent à ma problématique.</p>
                                 </div>
                             </div>
-
+ 
                             <a href="./fiche-synthese-veille.pdf" target="_blank" rel="noopener noreferrer"
                                 class="inline-flex w-fit items-center gap-2 rounded-xl bg-sky-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-sky-700">
                                 <i class="fa-solid fa-file-pdf"></i>
                                 Ouvrir la fiche en PDF
                             </a>
                         </div>
-
+ 
                         <div class="mt-7 overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
                             <table class="synth-table w-full min-w-[1000px] border-collapse">
                                 <thead>
@@ -1437,7 +1439,7 @@
                 </article>
             </div>
         </section>
-
+ 
         <!-- Contact -->
         <section id="contact" class="px-5 py-28 sm:px-8 lg:py-36">
             <div class="mx-auto max-w-7xl">
@@ -1450,7 +1452,7 @@
                         directement.
                     </p>
                 </div>
-
+ 
                 <div class="mt-14 grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
                     <!-- Formulaire -->
                     <form id="contactForm" class="glass reveal rounded-3xl p-7 sm:p-9">
@@ -1466,37 +1468,37 @@
                                     class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-sky-500 focus:ring-4 focus:ring-sky-100">
                             </div>
                         </div>
-
+ 
                         <div class="mt-6">
                             <label for="subject" class="mb-2 block text-sm font-semibold text-slate-800">Sujet</label>
                             <input id="subject" name="subject" type="text" required placeholder="Objet de votre message"
                                 class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-sky-500 focus:ring-4 focus:ring-sky-100">
                         </div>
-
+ 
                         <div class="mt-6">
                             <label for="message" class="mb-2 block text-sm font-semibold text-slate-800">Message</label>
                             <textarea id="message" name="message" rows="6" required placeholder="Écrivez votre message..."
                                 class="w-full resize-y rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-sky-500 focus:ring-4 focus:ring-sky-100"></textarea>
                         </div>
-
+ 
                         <button type="submit"
                             class="mt-7 inline-flex items-center gap-2 rounded-xl bg-sky-600 px-6 py-3 font-semibold text-white shadow-sm transition hover:bg-sky-700">
                             <i class="fa-solid fa-paper-plane"></i>
                             Envoyer le message
                         </button>
-
+ 
                         <p id="formStatus" class="mt-4 hidden text-sm font-medium"></p>
                     </form>
-
+ 
                     <!-- Coordonnées -->
                     <aside class="glass reveal rounded-3xl p-7 sm:p-9">
                         <h3 class="text-2xl font-bold text-slate-900">Coordonnées directes</h3>
-
+ 
                         <p class="mt-4 leading-7 text-slate-600">
                             Retrouvez mes travaux sur GitHub ou contactez-moi par
                             email et LinkedIn.
                         </p>
-
+ 
                         <div class="mt-8 space-y-4">
                             <a href="mailto:jabirlaghribi@gmail.com"
                                 class="flex items-center gap-4 rounded-2xl border border-slate-200 bg-white p-4 transition hover:border-sky-300 hover:bg-sky-50">
@@ -1506,7 +1508,7 @@
                                     <p class="truncate font-semibold text-slate-900">jabirlaghribi@gmail.com</p>
                                 </div>
                             </a>
-
+ 
                             <a href="https://www.linkedin.com/in/jabir-laghribi-494b08387" target="_blank" rel="noopener noreferrer"
                                 class="flex items-center gap-4 rounded-2xl border border-slate-200 bg-white p-4 transition hover:border-sky-300 hover:bg-sky-50">
                                 <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-sky-50 text-xl text-sky-700"><i class="fa-brands fa-linkedin-in"></i></div>
@@ -1515,7 +1517,7 @@
                                     <p class="font-semibold text-slate-900">Jabir LAGHRIBI</p>
                                 </div>
                             </a>
-
+ 
                             <a href="https://github.com/jlaghribi1-hash" target="_blank" rel="noopener noreferrer"
                                 class="flex items-center gap-4 rounded-2xl border border-slate-200 bg-white p-4 transition hover:border-sky-300 hover:bg-sky-50">
                                 <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-slate-100 text-xl text-slate-800"><i class="fa-brands fa-github"></i></div>
@@ -1524,7 +1526,7 @@
                                     <p class="font-semibold text-slate-900">jlaghribi1-hash</p>
                                 </div>
                             </a>
-
+ 
                             <a href="https://drive.google.com/file/d/19gt0oMK07lihkKaQ-aOJwe92kWR_xwEN/view?usp=drive_link" target="_blank" rel="noopener noreferrer"
                                 class="flex items-center gap-4 rounded-2xl border border-slate-200 bg-white p-4 transition hover:border-sky-300 hover:bg-sky-50">
                                 <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-sky-50 text-xl text-sky-700"><i class="fa-solid fa-file-pdf"></i></div>
@@ -1534,7 +1536,7 @@
                                 </div>
                             </a>
                         </div>
-
+ 
                         <div class="mt-8 rounded-2xl border border-sky-200 bg-sky-50 p-5">
                             <div class="flex items-start gap-3">
                                 <i class="fa-solid fa-circle-info mt-1 text-sky-700"></i>
@@ -1550,7 +1552,7 @@
             </div>
         </section>
     </main>
-
+ 
     <!-- Footer -->
     <footer class="border-t border-slate-200 bg-white px-5 py-8 text-slate-600 sm:px-8">
         <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-5 text-center sm:flex-row sm:text-left">
@@ -1559,7 +1561,7 @@
                 <span class="font-semibold text-slate-900">Jabir LAGHRIBI</span>.
                 Tous droits réservés.
             </p>
-
+ 
             <div class="flex items-center gap-3">
                 <a href="https://drive.google.com/file/d/19gt0oMK07lihkKaQ-aOJwe92kWR_xwEN/view?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="CV"
                     class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-slate-300 bg-white text-slate-700 transition hover:bg-slate-100 hover:text-sky-700">
@@ -1580,7 +1582,7 @@
             </div>
         </div>
     </footer>
-
+ 
     <script>
         document.addEventListener("DOMContentLoaded", function () {
             /* Menu mobile */
@@ -1588,14 +1590,14 @@
             var mobileMenu = document.getElementById("mobileMenu");
             var menuIcon = document.getElementById("menuIcon");
             var mobileLinks = document.querySelectorAll(".mobile-link");
-
+ 
             function closeMobileMenu() {
                 mobileMenu.classList.add("hidden");
                 menuButton.setAttribute("aria-expanded", "false");
                 menuIcon.classList.remove("fa-xmark");
                 menuIcon.classList.add("fa-bars");
             }
-
+ 
             menuButton.addEventListener("click", function () {
                 var isHidden = mobileMenu.classList.contains("hidden");
                 if (isHidden) {
@@ -1607,20 +1609,20 @@
                     closeMobileMenu();
                 }
             });
-
+ 
             mobileLinks.forEach(function (link) {
                 link.addEventListener("click", closeMobileMenu);
             });
-
+ 
             window.addEventListener("resize", function () {
                 if (window.innerWidth >= 1280) {
                     closeMobileMenu();
                 }
             });
-
+ 
             /* Animations d'apparition */
             var revealElements = document.querySelectorAll(".reveal");
-
+ 
             if ("IntersectionObserver" in window) {
                 var revealObserver = new IntersectionObserver(
                     function (entries, observer) {
@@ -1641,21 +1643,21 @@
                     element.classList.add("visible");
                 });
             }
-
+ 
             /* Lien actif de la navigation */
             var sections = document.querySelectorAll("main section[id]");
             var navigationLinks = document.querySelectorAll(".nav-link");
-
+ 
             function updateActiveNavigation() {
                 var currentSectionId = "";
                 var scrollPosition = window.scrollY + 160;
-
+ 
                 sections.forEach(function (section) {
                     if (scrollPosition >= section.offsetTop) {
                         currentSectionId = section.getAttribute("id");
                     }
                 });
-
+ 
                 navigationLinks.forEach(function (link) {
                     var targetId = link.getAttribute("href").replace("#", "");
                     if (targetId === currentSectionId) {
@@ -1665,10 +1667,10 @@
                     }
                 });
             }
-
+ 
             updateActiveNavigation();
             window.addEventListener("scroll", updateActiveNavigation, { passive: true });
-
+ 
             /* Carrousel des certifications */
             var certificationSlider = document.getElementById("certificationSlider");
             var certificationSlides = Array.prototype.slice.call(document.querySelectorAll(".certification-slide"));
@@ -1676,7 +1678,7 @@
             var previousButton = document.getElementById("certPrev");
             var nextButton = document.getElementById("certNext");
             var currentCertification = 0;
-
+ 
             function updateCertification(index, shouldScroll) {
                 if (index < 0) {
                     currentCertification = certificationSlides.length - 1;
@@ -1685,7 +1687,7 @@
                 } else {
                     currentCertification = index;
                 }
-
+ 
                 certificationSlides.forEach(function (slide, slideIndex) {
                     if (slideIndex === currentCertification) {
                         slide.classList.add("is-active");
@@ -1693,7 +1695,7 @@
                         slide.classList.remove("is-active");
                     }
                 });
-
+ 
                 certificationDots.forEach(function (dot, dotIndex) {
                     if (dotIndex === currentCertification) {
                         dot.classList.remove("h-2.5", "w-2.5", "bg-slate-300");
@@ -1703,7 +1705,7 @@
                         dot.classList.add("h-2.5", "w-2.5", "bg-slate-300");
                     }
                 });
-
+ 
                 if (shouldScroll) {
                     certificationSlides[currentCertification].scrollIntoView({
                         behavior: "smooth",
@@ -1712,33 +1714,33 @@
                     });
                 }
             }
-
+ 
             previousButton.addEventListener("click", function () {
                 updateCertification(currentCertification - 1, true);
             });
-
+ 
             nextButton.addEventListener("click", function () {
                 updateCertification(currentCertification + 1, true);
             });
-
+ 
             certificationDots.forEach(function (dot, index) {
                 dot.addEventListener("click", function () {
                     updateCertification(index, true);
                 });
             });
-
+ 
             var sliderScrollTimer;
-
+ 
             certificationSlider.addEventListener(
                 "scroll",
                 function () {
                     window.clearTimeout(sliderScrollTimer);
-
+ 
                     sliderScrollTimer = window.setTimeout(function () {
                         var sliderLeft = certificationSlider.getBoundingClientRect().left;
                         var nearestIndex = 0;
                         var nearestDistance = Infinity;
-
+ 
                         certificationSlides.forEach(function (slide, index) {
                             var distance = Math.abs(slide.getBoundingClientRect().left - sliderLeft);
                             if (distance < nearestDistance) {
@@ -1746,50 +1748,51 @@
                                 nearestIndex = index;
                             }
                         });
-
+ 
                         updateCertification(nearestIndex, false);
                     }, 100);
                 },
                 { passive: true }
             );
-
+ 
             updateCertification(0, false);
-
+ 
             /* Formulaire de contact */
             var contactForm = document.getElementById("contactForm");
             var formStatus = document.getElementById("formStatus");
-
+ 
             contactForm.addEventListener("submit", function (event) {
                 event.preventDefault();
-
+ 
                 if (!contactForm.checkValidity()) {
                     contactForm.reportValidity();
                     return;
                 }
-
+ 
                 var name = document.getElementById("name").value.trim();
                 var email = document.getElementById("email").value.trim();
                 var subject = document.getElementById("subject").value.trim();
                 var message = document.getElementById("message").value.trim();
-
+ 
                 var emailSubject = encodeURIComponent("Portfolio — " + subject);
                 var emailBody = encodeURIComponent(
                     "Nom : " + name + "\n" +
                     "Email : " + email + "\n\n" +
                     "Message :\n" + message
                 );
-
+ 
                 formStatus.textContent = "Ouverture de votre application de messagerie...";
                 formStatus.classList.remove("hidden", "text-red-600");
                 formStatus.classList.add("text-emerald-700");
-
+ 
                 window.location.href =
                     "mailto:jabirlaghribi@gmail.com?subject=" + emailSubject + "&body=" + emailBody;
             });
-
+ 
             /* Année automatique du footer */
             document.getElementById("currentYear").textContent = new Date().getFullYear();
         });
     </script>
 </body>
 </html>
+ 
